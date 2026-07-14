@@ -1,0 +1,5 @@
+#Assign str_1 as "Hello", str_2 as "134", str_3 as "##abc123##" and str_4 as " "
+str_1="Hello"
+str_2="123"
+str_3="##abc123##"
+str_4=" "
